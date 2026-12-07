@@ -1,0 +1,33 @@
+CS376 HW6 - Credits
+
+GAME MAP
+- Otomusu — Map Chip Maker, used to create the soil terrain.
+  https://otomusu.com/en/tools/map-chip-maker/
+  License: Free for personal and commercial use under Otomusu's Terms of Use.
+
+SPRITES
+- FreeGameSprites — burning aura fire spell effect, fire monster sprite, and ice slime monster sprite.
+  https://freegamesprites.com/
+  License: CC0
+
+- FreePixel — Player character sprite and walking animation.
+  https://freepixel.art/browse/characters/
+  License: Free for personal and commercial use under the FreePixel Asset License.
+
+- josehzz — Farming Crops 16×16, used for ingredient sprites and their growth stages.
+  https://opengameart.org/content/farming-crops-16x16
+  License: CC0
+
+FONT
+- Silkscreen — Pixel-style UI font, designed by Jason Kottke and distributed through Google Fonts.
+  https://fonts.google.com/specimen/Silkscreen
+  License: SIL Open Font License 1.1
+
+SOUND EFFECTS
+- Kenney — Interface Sounds, used for collecting ingredients and planting seeds.
+  https://kenney.nl/assets/interface-sounds
+  License: CC0
+
+- GreyFrogGames — Player Hit (Damage), used for player damage by monsters.
+  https://opengameart.org/content/player-hit-damage
+  License: CC0
